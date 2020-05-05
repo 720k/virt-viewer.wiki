@@ -1,3 +1,5 @@
 # About Conduit...
-Conduit is a simple port channel (see spice protocol [https://www.spice-space.org/documentation.html](https://www.spice-space.org/documentation.html) ) with a rdns name that starts with 'io.' .
-The idea is to create a direct connection between the Guest OS and the Client OS to expose client services to the guest.
+In a three way scenario Guest-Host-Client, where host and client are different machines, the idea is to create a connection between the Guest OS and the Client OS.
+
+Conduit is a simple port channel (see Spice protocol [https://www.spice-space.org/documentation.html](https://www.spice-space.org/documentation.html) ) with a rdns name that starts with 'io.' .
+ The port channel will be redirected to local socket named after 
