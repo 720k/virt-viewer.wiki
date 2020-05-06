@@ -5,7 +5,7 @@ The idea in this three way guest-host-client scenario is to create a simple way 
 
 A patched virt-viewer and a Guest software service can put in place such channel without tampering server side software or spice protocol, decoupling the functionality from the remote viewer.
 
-A player splitted in two parts, frontend and backend, with a simple MPV stream encapsulation protocol will do the rest. 
+A player ([bPlayer](https://github.com/720k/virt-viewer/wiki/bPlayer)) splitted in two parts, frontend and backend, with a simple MPV stream encapsulation protocol will do the rest. 
 
 
 
