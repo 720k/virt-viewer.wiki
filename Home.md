@@ -7,7 +7,7 @@ A patched virt-viewer and a Guest software service can put in place such channel
 
 A player ([bPlayer](https://github.com/720k/virt-viewer/wiki/bPlayer)) splitted in two parts, frontend and backend, with a simple MPV stream encapsulation protocol will do the rest. 
 
-A more [deeper explanation](https://github.com/720k/virt-viewer/wiki/Unfolding).
+A more [deeper explanation](https://github.com/720k/virt-viewer/wiki/Unfolding) and a some sparse [thoughts](https://github.com/720k/virt-viewer/wiki/Ideas).
 
 
 
