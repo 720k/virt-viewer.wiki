@@ -1,0 +1,2 @@
+# bPlayer
+bPlayer is an example of client/guest service (frontend/backend software) using [conduit](https://github.com/720k/virt-viewer/wiki/Conduit). The idea behind bPlayer is that it is possible to stream the uncompressed multimedia stream directly to the client and let it decode with buffering tecniques to avoid gaps during playback. The decoding/encoding power shifts from the hypervisor CPU/GPU to the client CPU/GPU.
