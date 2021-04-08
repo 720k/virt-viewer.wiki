@@ -4,4 +4,4 @@ Virt-viewer redirects this kind of port channel to local socket while a guest OS
 Both guest and client see conduit as a local port, with unprivileged access, named after the port channel.
 
 
- [conduitd source](https://github.com/720k/spice-conduit-d)
+ [spice-conduit-d source](https://github.com/720k/spice-conduit-d)
